@@ -1,4 +1,4 @@
-This page contains movies, sorted by franchise, and the settings that can be used for a reasonable HLG conversion.
+This page contains movies, sorted by franchise, and the settings that can be used for a reasonable HLG conversion. These settings have been determined by comparing the output of `hlgprev.sh` to monochrome SDR output of the same presentation, matching the HLG to the SDR as closely as possible.
 
 ## Marvel Cinematic Universe
 
