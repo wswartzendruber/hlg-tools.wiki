@@ -1,5 +1,3 @@
-# Welcome
-
 This page contains movies, sorted by franchise, and the settings that can be used for a reasonable HLG conversion.
 
 ## Marvel Cinematic Universe
