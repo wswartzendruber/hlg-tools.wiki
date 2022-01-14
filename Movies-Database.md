@@ -15,3 +15,9 @@ This page contains movies, sorted by franchise, and the settings that can be use
 | Title                                 | UPC             | Command                                   |
 |---------------------------------------|-----------------|-------------------------------------------|
 | _Captain America: The Winter Soldier_ | 7-86936-86192-1 | `pq2hlg -m 793 -l 1.8 -s 128 pq2hlg.cube` |
+
+### Phase Three
+
+| Title                        | UPC             | Command                                   |
+|------------------------------|-----------------|-------------------------------------------|
+| _Captain America: Civil War_ | 7-86936-86195-2 | `pq2hlg -m 717 -l 1.8 -s 128 pq2hlg.cube` |
