@@ -1,26 +1,26 @@
 This page contains movies, sorted by franchise, and the settings that can be used for a reasonable HLG conversion. These settings have been determined by comparing the output of `hlgprev.sh` to monochrome SDR output of the same presentation, matching the HLG to the SDR as closely as possible.
 
-## Marvel Cinematic Universe
+# Marvel Cinematic Universe
 
-### Phase One
+## Phase One
 
 | Title                                | UPC             | Command                                   |
 |--------------------------------------|-----------------|-------------------------------------------|
 | _Captain America: The First Avenger_ | 7-86936-86189-1 | `pq2hlg -m 595 -l 2.0 -s 128 pq2hlg.cube` |
 
-### Phase Two
+## Phase Two
 
 | Title                                 | UPC             | Command                                   |
 |---------------------------------------|-----------------|-------------------------------------------|
 | _Captain America: The Winter Soldier_ | 7-86936-86192-1 | `pq2hlg -m 793 -l 1.8 -s 128 pq2hlg.cube` |
 
-### Phase Three
+## Phase Three
 
 | Title                        | UPC             | Command                                   |
 |------------------------------|-----------------|-------------------------------------------|
 | _Captain America: Civil War_ | 7-86936-86195-2 | `pq2hlg -m 717 -l 1.8 -s 128 pq2hlg.cube` |
 
-## Miscellaneous
+# Miscellaneous
 
 | Title                 | UPC             | Command                                   |
 |-----------------------|-----------------|-------------------------------------------|
