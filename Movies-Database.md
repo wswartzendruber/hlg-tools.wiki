@@ -4,9 +4,10 @@ This page contains movies, sorted by franchise, and the settings that can be use
 
 ## Phase One
 
-| Title                                | UPC             | Command                                   |
-|--------------------------------------|-----------------|-------------------------------------------|
-| _Captain America: The First Avenger_ | 7-86936-86189-1 | `pq2hlg -m 595 -l 2.0 -s 128 pq2hlg.cube` |
+| Title                                | UPC             | Command                                    |
+|--------------------------------------|-----------------|--------------------------------------------|
+| _Captain America: The First Avenger_ | 7-86936-86189-1 | `pq2hlg -m 595 -l 2.0 -s 128 pq2hlg.cube`  |
+| _The Avengers_                       | 7-86936-85934-8 | `pq2hlg -m 1000 -l 1.0 -s 128 pq2hlg.cube` |
 
 ## Phase Two
 
