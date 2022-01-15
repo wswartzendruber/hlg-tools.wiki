@@ -11,9 +11,10 @@ This page contains movies, sorted by franchise, and the settings that can be use
 
 ## Phase Two
 
-| Title                                 | UPC             | Command                                   |
-|---------------------------------------|-----------------|-------------------------------------------|
-| _Captain America: The Winter Soldier_ | 7-86936-86192-1 | `pq2hlg -m 793 -l 1.8 -s 128 pq2hlg.cube` |
+| Title                                 | UPC             | Command                                    |
+|---------------------------------------|-----------------|--------------------------------------------|
+| _Captain America: The Winter Soldier_ | 7-86936-86192-1 | `pq2hlg -m 793 -l 1.8 -s 128 pq2hlg.cube`  |
+| _Avengers: Age of Ultron_             | 7-86936-85936-2 | `pq2hlg -m 1000 -l 1.5 -s 128 pq2hlg.cube` |
 
 ## Phase Three
 
