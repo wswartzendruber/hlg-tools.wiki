@@ -22,6 +22,7 @@ This page contains movies, sorted by franchise, and the settings that can be use
 
 | Title                        | UPC             | Command                                   |
 |------------------------------|-----------------|-------------------------------------------|
+| _Iron Man 3_                 | 7-86936-86204-1 | `pq2hlg -m 572 -l 2.0 -s 128 pq2hlg.cube` |
 | _Captain America: Civil War_ | 7-86936-86195-2 | `pq2hlg -m 717 -l 1.8 -s 128 pq2hlg.cube` |
 
 # Miscellaneous
