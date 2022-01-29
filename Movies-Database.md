@@ -23,9 +23,10 @@ This page contains movies, sorted by franchise, and the settings that can be use
 
 ## Phase Three
 
-| Title                        | UPC             | Command                                   |
-|------------------------------|-----------------|-------------------------------------------|
-| _Captain America: Civil War_ | 7-86936-86195-2 | `pq2hlg -m 717 -l 1.8 -s 128 pq2hlg.cube` |
+| Title                        | UPC             | Command                                    |
+|------------------------------|-----------------|--------------------------------------------|
+| _Captain America: Civil War_ | 7-86936-86195-2 | `pq2hlg -m 717 -l 1.8 -s 128 pq2hlg.cube`  |
+| _Thor: Ragnarok_             | 7-86936-85586-9 | `pq2hlg -m 1000 -l 1.9 -s 128 pq2hlg.cube` |
 
 # Miscellaneous
 
