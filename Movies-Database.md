@@ -19,7 +19,7 @@ This page contains movies, sorted by franchise, and the settings that can be use
 | _Iron Man 3_                          | 7-86936-86204-1 | `pq2hlg -m 572 -l 2.0 -s 128 pq2hlg.cube`  |
 | _Thor: The Dark World_                | 7-86936-86451-9 | `pq2hlg -m 600 -l 2.6 -s 128 pq2hlg.cube`  |
 | _Captain America: The Winter Soldier_ | 7-86936-86192-1 | `pq2hlg -m 793 -l 1.8 -s 128 pq2hlg.cube`  |
-| _Avengers: Age of Ultron_             | 7-86936-85936-2 | `pq2hlg -m 1000 -l 1.6 -s 128 pq2hlg.cube` |
+| _Avengers: Age of Ultron_             | 7-86936-85936-2 | `pq2hlg -m 1932 -l 1.6 -s 128 pq2hlg.cube` |
 
 ## Phase Three
 
