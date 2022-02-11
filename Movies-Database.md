@@ -34,4 +34,4 @@ This page contains movies, sorted by franchise, and the settings that can be use
 |-----------------------|-----------------|--------------------------------------------|
 | _300_                 | 8-83929-71937-2 | `pq2hlg -m 439 -l 2.0 -s 128 pq2hlg.cube`  |
 | _Alita: Battle Angel_ | 0-24543-52017-7 | `pq2hlg -m 737 -l 4.7 -s 128 pq2hlg.cube`  |
-| _Ghost in the Shell_  | 0-32429-27196-9 | `pq2hlg -m 1000 -l 2.2 -s 128 pq2hlg.cube` |
+| _Ghost in the Shell_  | 0-32429-27196-9 | `pq2hlg -m 1000 -l 2.4 -s 128 pq2hlg.cube` |
