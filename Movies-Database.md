@@ -1,5 +1,11 @@
 This page contains movies, sorted by franchise, and the settings that can be used for a reasonable HLG conversion. These settings have been determined by comparing the output of `hlgprev.sh` to monochrome SDR output of the same presentation, matching the HLG to the SDR as closely as possible.
 
+# DC Extended Universe
+
+| Title                        | UPC             | Command                                   |
+|------------------------------|-----------------|-------------------------------------------|
+| Zack Snyder's Justice League | 8-83929-77473-9 | `pq2hlg -m 597 -l 2.8 -s 128 pq2hlg.cube`
+
 # Marvel Cinematic Universe
 
 ## Phase One
