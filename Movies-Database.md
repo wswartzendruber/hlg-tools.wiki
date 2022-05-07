@@ -2,9 +2,9 @@ This page contains movies, sorted by franchise, and the settings that can be use
 
 # DC Extended Universe
 
-| Title                        | UPC             | Command                                   |
-|------------------------------|-----------------|-------------------------------------------|
-| Zack Snyder's Justice League | 8-83929-77473-9 | `pq2hlg -m 597 -l 2.8 -s 128 pq2hlg.cube`
+| Title                          | UPC             | Command                                   |
+|--------------------------------|-----------------|-------------------------------------------|
+| _Zack Snyder's Justice League_ | 8-83929-77473-9 | `pq2hlg -m 597 -l 2.8 -s 128 pq2hlg.cube`
 
 # Marvel Cinematic Universe
 
