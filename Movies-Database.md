@@ -13,7 +13,7 @@ This page contains movies, sorted by franchise, and the settings that can be use
 
 | Title                                | UPC             | Command                                    |
 |--------------------------------------|-----------------|--------------------------------------------|
-| _Iron Man_                           | 7-86936-86198-3 | `pq2hlg -m 826 -l 1.3 -s 128 pq2hlg.cube`  |
+| _Iron Man_                           | 7-86936-86198-3 | `pq2hlg -m 826 -r 100 -s 128 pq2hlg.cube`  |
 | _Iron Man 2_                         | 7-86936-86201-0 | `pq2hlg -m 558 -l 1.7 -s 128 pq2hlg.cube`  |
 | _Thor_                               | 7-86936-86447-2 | `pq2hlg -m 566 -l 2.2 -s 128 pq2hlg.cube`  |
 | _Captain America: The First Avenger_ | 7-86936-86189-1 | `pq2hlg -m 595 -l 2.0 -s 128 pq2hlg.cube`  |
