@@ -4,7 +4,7 @@ This page contains movies, sorted by franchise, and the settings that can be use
 
 | Title                          | UPC             | Command                                    |
 |--------------------------------|-----------------|--------------------------------------------|
-| _Man of Steel_                 | 8-83929-54486-8 | `pq2hlg -m 7770 -l 3.0 -s 128 pq2hlg.cube` |
+| _Man of Steel_                 | 8-83929-54486-8 | `pq2hlg -m 7770 -l 2.7 -s 128 pq2hlg.cube` |
 | _Zack Snyder's Justice League_ | 8-83929-77473-9 | `pq2hlg -m 597 -l 2.8 -s 128 pq2hlg.cube`  |
 
 # Marvel Cinematic Universe
