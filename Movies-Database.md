@@ -35,6 +35,16 @@ This page contains movies, sorted by franchise, and the settings that can be use
 | _Captain America: Civil War_ | 7-86936-86195-2 | `pq2hlg -m 717 -l 1.8 -s 128 pq2hlg.cube`  |
 | _Thor: Ragnarok_             | 7-86936-85586-9 | `pq2hlg -m 1000 -l 1.9 -s 128 pq2hlg.cube` |
 
+# Star Trek
+
+| Title                                 | UPC             | Command                                    |
+|---------------------------------------|-----------------|--------------------------------------------|
+| _Star Trek: The Motion Picture_       | 1-91329-22750-3 | `pq2hlg -m 1000 -l 1.7 -s 128 pq2hlg.cube` |
+| _Star Trek II: The Wrath of Khan_     | 1-91329-22750-3 | `pq2hlg -m 1000 -l 1.0 -s 128 pq2hlg.cube` |
+| _Star Trek III: The Search for Spock_ | 1-91329-22750-3 | `pq2hlg -m 1000 -l 1.0 -s 128 pq2hlg.cube` |
+| _Star Trek IV: The Voyage Home_       | 1-91329-22750-3 | `pq2hlg -m 1000 -r 100 -s 128 pq2hlg.cube` |
+| _Star Trek V: The Final Frontier_     | 1-91329-22750-3 | `pq2hlg -m 1000 -l 2.5 -s 128 pq2hlg.cube` |
+
 # Miscellaneous
 
 | Title                          | UPC             | Command                                    |
