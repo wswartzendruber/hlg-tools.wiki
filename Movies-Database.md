@@ -35,9 +35,10 @@ In some cases, a movie's reference white level is specified, and this works with
 | Title                                | UPC             | Command                                    |
 |--------------------------------------|-----------------|--------------------------------------------|
 | _Man of Steel_                       | 8-83929-54486-8 | `pq2hlg -m 7770 -l 2.7 -s 128 pq2hlg.cube` |
-| _Man of Steel_                       | 8-83929-54486-8 | `pq2hlg -m 7770 -e 1.5 -s 128 pq2hlg.cube` |
+|                                      |                 | `pq2hlg -m 7770 -e 1.5 -s 128 pq2hlg.cube` |
 | _Batman v Superman: Dawn of Justice_ | 8-83929-53845-4 | `pq2hlg -m 4000 -r 100 -s 128 pq2hlg.cube` |
 | _Wonder Woman_                       | 8-83929-55327-3 | `pq2hlg -m 1721 -l 1.4 -s 128 pq2hlg.cube` |
+|                                      |                 | `pq2hlg -m 1721 -e 1.1 -s 128 pq2hlg.cube` |
 | _Zack Snyder's Justice League_       | 8-83929-77473-9 | `pq2hlg -m 597 -l 2.8 -s 128 pq2hlg.cube`  |
 
 # Star Trek
