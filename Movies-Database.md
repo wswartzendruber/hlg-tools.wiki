@@ -40,6 +40,7 @@ In some cases, a movie's reference white level is specified, and this works with
 | _Wonder Woman_                       | 8-83929-55327-3 | `pq2hlg -m 1721 -l 1.4 -s 128 pq2hlg.cube` |
 |                                      |                 | `pq2hlg -m 1721 -e 1.1 -s 128 pq2hlg.cube` |
 | _Zack Snyder's Justice League_       | 8-83929-77473-9 | `pq2hlg -m 597 -l 2.8 -s 128 pq2hlg.cube`  |
+|                                      |                 | `pq2hlg -m 597 -e 1.4 -s 128 pq2hlg.cube`  |
 
 # Star Trek
 
