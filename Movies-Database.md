@@ -49,6 +49,7 @@ In some cases, a movie's reference white level is specified, and this works with
 | _Star Trek: The Motion Picture_          | 1-91329-22750-3 | `pq2hlg -m 1000 -l 1.7  -s 128 pq2hlg.cube` |
 |                                          |                 | `pq2hlg -m 1000 -e 1.2  -s 128 pq2hlg.cube` |
 | _Star Trek II: The Wrath of Khan_        | 1-91329-22750-3 | `pq2hlg -m 1000 -l 1.25 -s 128 pq2hlg.cube` |
+|                                          |                 | `pq2hlg -m 1000 -e 1.05 -s 128 pq2hlg.cube` |
 | _Star Trek III: The Search for Spock_    | 1-91329-22750-3 | `pq2hlg -m 1000 -r 100  -s 128 pq2hlg.cube` |
 | _Star Trek IV: The Voyage Home_          | 1-91329-22750-3 | `pq2hlg -m 1000 -r 100  -s 128 pq2hlg.cube` |
 | _Star Trek V: The Final Frontier_        | 1-91329-22750-3 | `pq2hlg -m 1000 -l 2.5  -s 128 pq2hlg.cube` |
