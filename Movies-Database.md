@@ -8,26 +8,26 @@ In some cases, a movie's reference white level is specified, and this works with
 
 | Title                                | UPC             | Command                                    |
 |--------------------------------------|-----------------|--------------------------------------------|
-| _Iron Man_                           | 7-86936-86198-3 | `pq2hlg -m 826 -r 100 -s 128 pq2hlg.cube`  |
-| _Iron Man 2_                         | 7-86936-86201-0 | `pq2hlg -m 558 -l 1.7 -s 128 pq2hlg.cube`  |
-| _Thor_                               | 7-86936-86447-2 | `pq2hlg -m 566 -l 2.2 -s 128 pq2hlg.cube`  |
-| _Captain America: The First Avenger_ | 7-86936-86189-1 | `pq2hlg -m 595 -r 100 -s 128 pq2hlg.cube`  |
+| _Iron Man_                           | 7-86936-86198-3 | `pq2hlg -m 826  -r 100 -s 128 pq2hlg.cube` |
+| _Iron Man 2_                         | 7-86936-86201-0 | `pq2hlg -m 558  -l 1.7 -s 128 pq2hlg.cube` |
+| _Thor_                               | 7-86936-86447-2 | `pq2hlg -m 566  -l 2.2 -s 128 pq2hlg.cube` |
+| _Captain America: The First Avenger_ | 7-86936-86189-1 | `pq2hlg -m 595  -r 100 -s 128 pq2hlg.cube` |
 | _The Avengers_                       | 7-86936-85934-8 | `pq2hlg -m 1000 -l 1.0 -s 128 pq2hlg.cube` |
 
 ## Phase Two
 
 | Title                                 | UPC             | Command                                    |
 |---------------------------------------|-----------------|--------------------------------------------|
-| _Iron Man 3_                          | 7-86936-86204-1 | `pq2hlg -m 572 -r 100 -s 128 pq2hlg.cube`  |
-| _Thor: The Dark World_                | 7-86936-86451-9 | `pq2hlg -m 600 -l 2.6 -s 128 pq2hlg.cube`  |
-| _Captain America: The Winter Soldier_ | 7-86936-86192-1 | `pq2hlg -m 793 -l 1.8 -s 128 pq2hlg.cube`  |
+| _Iron Man 3_                          | 7-86936-86204-1 | `pq2hlg -m 572  -r 100 -s 128 pq2hlg.cube` |
+| _Thor: The Dark World_                | 7-86936-86451-9 | `pq2hlg -m 600  -l 2.6 -s 128 pq2hlg.cube` |
+| _Captain America: The Winter Soldier_ | 7-86936-86192-1 | `pq2hlg -m 793  -l 1.8 -s 128 pq2hlg.cube` |
 | _Avengers: Age of Ultron_             | 7-86936-85936-2 | `pq2hlg -m 1932 -l 1.6 -s 128 pq2hlg.cube` |
 
 ## Phase Three
 
 | Title                        | UPC             | Command                                    |
 |------------------------------|-----------------|--------------------------------------------|
-| _Captain America: Civil War_ | 7-86936-86195-2 | `pq2hlg -m 717 -l 1.8 -s 128 pq2hlg.cube`  |
+| _Captain America: Civil War_ | 7-86936-86195-2 | `pq2hlg -m 717  -l 1.8 -s 128 pq2hlg.cube` |
 | _Thor: Ragnarok_             | 7-86936-85586-9 | `pq2hlg -m 1000 -l 1.9 -s 128 pq2hlg.cube` |
 
 # SnyderVerse
@@ -39,8 +39,8 @@ In some cases, a movie's reference white level is specified, and this works with
 | _Batman v Superman: Dawn of Justice_ | 8-83929-53845-4 | `pq2hlg -m 4000 -r 100 -s 128 pq2hlg.cube` |
 | _Wonder Woman_                       | 8-83929-55327-3 | `pq2hlg -m 1721 -l 1.4 -s 128 pq2hlg.cube` |
 |                                      |                 | `pq2hlg -m 1721 -e 1.1 -s 128 pq2hlg.cube` |
-| _Zack Snyder's Justice League_       | 8-83929-77473-9 | `pq2hlg -m 597 -l 2.8 -s 128 pq2hlg.cube`  |
-|                                      |                 | `pq2hlg -m 597 -e 1.4 -s 128 pq2hlg.cube`  |
+| _Zack Snyder's Justice League_       | 8-83929-77473-9 | `pq2hlg -m 597  -l 2.8 -s 128 pq2hlg.cube` |
+|                                      |                 | `pq2hlg -m 597  -e 1.4 -s 128 pq2hlg.cube` |
 
 # Star Trek
 
@@ -62,10 +62,12 @@ In some cases, a movie's reference white level is specified, and this works with
 
 | Title                          | UPC             | Command                                     |
 |--------------------------------|-----------------|---------------------------------------------|
-| _300_                          | 8-83929-71937-2 | `pq2hlg -m 439 -r 100   -s 128 pq2hlg.cube` |
-| _Alita: Battle Angel_          | 0-24543-52017-7 | `pq2hlg -m 162 -r 48    -s 128 pq2hlg.cube` |
+| _300_                          | 8-83929-71937-2 | `pq2hlg -m 439  -r 100  -s 128 pq2hlg.cube` |
+| _Alita: Battle Angel_          | 0-24543-52017-7 | `pq2hlg -m 162  -r 48   -s 128 pq2hlg.cube` |
 | _Ghost in the Shell_           | 0-32429-27196-9 | `pq2hlg -m 1000 -l 2.4  -s 128 pq2hlg.cube` |
 |                                |                 | `pq2hlg -m 1000 -e 1.3  -s 128 pq2hlg.cube` |
 | _Interstellar_                 | 0-32429-30047-8 | `pq2hlg -m 1242 -e 0.9  -s 128 pq2hlg.cube` |
 | _Rogue One: A Star Wars Story_ | 7-86936-87008-4 | `pq2hlg -m 1049 -l 1.4  -s 128 pq2hlg.cube` |
 |                                |                 | `pq2hlg -m 1049 -e 1.15 -s 128 pq2hlg.cube` |
+| _Top Gun_                      | 0-32429-33539-5 | `pq2hlg -m 1000 -e 1.2  -s 128 pq2hlg.cube` |
+| _Top Gun: Maverick_            | 0-32429-34329-1 | `pq2hlg -m 617  -e 1.4  -s 128 pq2hlg.cube` |
