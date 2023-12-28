@@ -69,6 +69,6 @@ In some cases, a movie's reference white level is specified, and this works with
 | _Interstellar_                 | 0-32429-30047-8 | `pq2hlg -m 1242 -e 0.9  -s 128 pq2hlg.cube` |
 | _Rogue One: A Star Wars Story_ | 7-86936-87008-4 | `pq2hlg -m 1049 -l 1.4  -s 128 pq2hlg.cube` |
 |                                |                 | `pq2hlg -m 1049 -e 1.15 -s 128 pq2hlg.cube` |
+| _Titanic_ [1997]               | 1-91329-24930-7 | `pq2hlg -m 283  -e 1.05 -s 128 pq2hlg.cube` |
 | _Top Gun_                      | 0-32429-33539-5 | `pq2hlg -m 1000 -e 1.2  -s 128 pq2hlg.cube` |
 | _Top Gun: Maverick_            | 0-32429-34329-1 | `pq2hlg -m 617  -e 1.4  -s 128 pq2hlg.cube` |
-| _Titanic_ [1997]               | 1-91329-24930-7 | `pq2hlg -m 283  -e 1.05 -s 128 pq2hlg.cube` |
