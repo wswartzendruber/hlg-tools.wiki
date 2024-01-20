@@ -1,6 +1,6 @@
 # Introduction
 
-Welcome to the **hlg-tools** wiki! This is where documentation and tutorials are kept for the project. You can also find a collection of **pq2hlg** commands in the [Movies Database](../Movies-Database).
+Welcome to the **hlg-tools** wiki! This is where documentation and tutorials are kept for the project. You can also find a collection of **pq2hlg** commands in the [Movies Database](./Movies-Database).
 
 # Tools
 
@@ -13,4 +13,4 @@ These are the main parts of the **hlg-tools** suite. Most of them generate 3D LU
 
 # Movies Database
 
-The [Movies Database](../Movies-Database) wiki page contains reasonable **pq2hlg** commands for movies I have personally converted to HLG.
+The [Movies Database](./Movies-Database) wiki page contains reasonable **pq2hlg** commands for movies I have personally converted to HLG.
