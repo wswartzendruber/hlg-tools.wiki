@@ -7,7 +7,7 @@ Welcome to the **hlg-tools** wiki! This is where documentation and tutorials are
 These are the main parts of the **hlg-tools** suite. Most of them generate 3D LUTs that perform some type of conversion.
 
 * [**pq2hlg**](./pq2hlg) - LUT generator for converting PQ (typically HDR10) into HLG
-* **hlg2pq** - LUT generator for converting HLG into PQ (typically HDR10)
+* [**hlg2pq**](./hlg2pq) - LUT generator for converting HLG into PQ (typically HDR10)
 * **mono709** - LUT generator for grayscaling BT.709 SDR
 * **pqstat** - Accepts a raw 10-bit PQ stream and outputs basic statistics
 
