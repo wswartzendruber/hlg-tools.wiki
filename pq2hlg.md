@@ -119,6 +119,6 @@ With our generated LUT in hand, we can now use FFmpeg (for instance) to convert 
 
 Assuming the movie is available in a file called `pq.mkv`, the following command will get things done:
 
-`ffmpeg -i pq.mkv -vf crop=3840:1600,format=rgb48le,lut3d=pq2hlg.cube,format=yuv420p10le -color_primaries bt2020 -color_trc bt2020-10 -colorspace bt2020nc -c:v libx264 -b:v 38M -preset slower -tune grain -x265-params atc-sei=18:pic_struct=0 -c:a aac -b:a 640K hlg.mkv`
+`ffmpeg -i pq.mkv -vf crop=3840:1600,format=rgb48le,lut3d=pq2hlg.cube,format=yuv420p10le -color_primaries bt2020 -color_trc bt2020-10 -colorspace bt2020nc -c:v libx265 -b:v 38M -preset slower -tune grain -x265-params atc-sei=18:pic_struct=0 -c:a aac -b:a 640K hlg.mkv`
 
 This is, of course, merely an example and many personal preferences can be modified.
