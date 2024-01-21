@@ -27,7 +27,7 @@ Licensed under the Mozilla Public License 2.0
 
 # Introduction
 
-**hlg2pg** generates Cube LUTs that will convert video streams from Hybrid Log-Gamma HDR into Perceptual Quantizer (PQ) HDR. This can be used, for example, for viewing originally-HLG content on PQ-only devices while preserving HDR, as HLG on PQ-only devices will typically play back as SDR.
+**hlg2pg** generates Cube LUTs that will convert video streams from Hybrid Log-Gamma (HLG) HDR into Perceptual Quantizer (PQ) HDR. This can be used, for example, for viewing originally-HLG content on PQ-only devices while preserving HDR, as HLG on PQ-only devices will typically play back as SDR.
 
 Converting from HLG to PQ is typically a rather static process. As such, a single LUT can probably be generated that will work on multiple input files. Note that HLG input should have reference white at 75% signal level (203 nits in a reference environment).
 
@@ -56,7 +56,7 @@ As stated above, this Cube LUT (**hlg2pq.cube**) can be used with any properly-g
 
 With our generated LUT in hand, we can now use FFmpeg (for instance) to convert our video.
 
-Assuming the movie is available in a file called `pq.mkv`, the following command will get things done:
+Assuming the video is available in a file called `pq.mkv`, the following command will get things done:
 
 `ffmpeg -i hlg.mkv -vf format=rgb48le,lut3d=hlg2pq.cube,format=yuv420p10le -color_primaries bt2020 -color_trc smpte2084 -colorspace bt2020nc -c:v libx265 -b:v 38M -preset slower -tune grain -c:a aac -b:a 256K pq.mkv`
 
