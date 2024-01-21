@@ -106,3 +106,5 @@ We could also generate a similar LUT by providing an exposure adjustment factor 
 `pq2hlg -m 162 -e 1.62 pq2hlg.cube`
 
 In both cases, the resulting LUT is named **pq2hlg.cube**. We will be passing this to FFmpeg in the next step.
+
+For other movies, see the [Movies Database](../Movies-Database). A guide for determining these parameters by hand will be posted at a later date.
