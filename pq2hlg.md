@@ -99,7 +99,7 @@ There are two things we need to know in order to generate a Cube LUT:
 1. The input's MaxCLL value
 2. The exposure adjustment needed
 
-MaxCLL is essentially the peak brightness of a HDR10 video, which can typically be extracted from metadata. The exposure adjustment is a factor that will scale the input's brightness to match the consistent brightness expected by HLG; it is crucial that this be set correctly for HLG to look correct when played back on SDR. Alternatively, the exposure adjustment can be set if the input's reference white value is known.
+MaxCLL is essentially the peak brightness of a HDR10 video, which can typically be extracted from metadata. Meanwhile, the exposure adjustment is a factor that will scale the input's brightness to match the consistent brightness expected by HLG; it is crucial that this be set correctly for HLG to look good when played back on SDR. Alternatively, this can be set by providing the input's reference white value, if that is known.
 
 In the case of *Alita: Battle Angel*, the MaxCLL value is **162** nits and it's reference white value is **48** nits. These values can be provided to **pq2hlg** like so:
 
@@ -109,9 +109,9 @@ We could also generate a similar LUT by providing an exposure adjustment factor 
 
 `pq2hlg -m 162 -e 1.62 pq2hlg.cube`
 
-In both cases, the resulting LUT is named `pq2hlg.cube`. We will be passing this to FFmpeg in the next step.
+In both cases, the resulting LUT is named `pq2hlg.cube`. We will be passing this into FFmpeg in the next step.
 
-For other movies, see the [Movies Database](./Movies-Database). A guide for determining these parameters by hand will be posted at a later date.
+For other movies, see the [Movies Database](./Movies-Database). As that list in inherently non-exhaustive, a guide for determining these parameters by hand will be posted at a later date.
 
 ## Convert with FFmpeg
 
