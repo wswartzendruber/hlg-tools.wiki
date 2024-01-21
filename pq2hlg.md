@@ -79,14 +79,18 @@ Regarding the first point above, HLG video streams are mastered in relative brig
 Regarding the second point above, HLG is inherently easy here because its gamma curve was designed for it. That is, a HLG video signal can be naively displayed on a modern BT.2020 SDR device with very acceptable results. And if a legacy BT.709 SDR device knows how to map BT.2020
 color, a HLG presentation can then be viewed on such a device with very little indication that it wasn't originally mastered for BT.709 SDR to begin with. This last situation is something that has been continually improving as software support for BT.2020 to BT.709 conversion becomes more widely supported.
 
-# Example Walkthrough
+# Example
 
 Here's an example of HDR10-to-HLG conversion using entirely free and open source software (FOSS). Specifically, we'll be converting *Alita: Battle Angel* from HDR10 to HLG. First we'll generate a Cube LUT specific to this movie's brightness characteristics and then we'll pass the LUT into FFmpeg to perform the actual conversion.
 
-The prerequisites for this example are:
+For this example, we'll assume the following are available in the active `PATH`:
 
 1. hlg-tools-2.x.x
 2. FFmpeg
+
+We'll also assume the presence of our example movie in the current directory:
+
+1. `pq.mkv`
 
 ## Generate a LUT
 
@@ -105,6 +109,16 @@ We could also generate a similar LUT by providing an exposure adjustment factor 
 
 `pq2hlg -m 162 -e 1.62 pq2hlg.cube`
 
-In both cases, the resulting LUT is named **pq2hlg.cube**. We will be passing this to FFmpeg in the next step.
+In both cases, the resulting LUT is named `pq2hlg.cube`. We will be passing this to FFmpeg in the next step.
 
 For other movies, see the [Movies Database](./Movies-Database). A guide for determining these parameters by hand will be posted at a later date.
+
+## Convert with FFmpeg
+
+With our generated LUT in hand, we can now use FFmpeg (for instance) to convert our video.
+
+Assuming the movie is available in a file called `pq.mkv`, the following command will get things done:
+
+`ffmpeg -i pq.mkv -vf crop=3840:1600,format=rgb48le,lut3d=pq2hlg.cube,format=yuv420p10le -color_primaries bt2020 -color_trc bt2020-10 -colorspace bt2020nc -c:v libx264 -b:v 38M -preset slower -tune grain -x265-params atc-sei=18:pic_struct=0 -c:a aac -b:a 640K hlg.mkv`
+
+This is, of course, merely an example and many personal preferences can be modified.
