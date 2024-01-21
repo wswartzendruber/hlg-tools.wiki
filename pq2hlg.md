@@ -41,7 +41,7 @@ Licensed under the Mozilla Public License 2.0
 
 # Introduction
 
-**pq2hlg** generates 3D LUTs that will convert video streams from Perceptual Quantizer (PQ) HDR into Hybrid Log-Gamma (HLG) HDR. This can be used, for example, to convert 4K UltraHD discs to HLG thereby allowing for more universal playback on devices including SDR displays.
+**pq2hlg** generates 3D LUTs that will convert video streams from Perceptual Quantizer (PQ) HDR into Hybrid Log-Gamma (HLG) HDR. This can be used, for example, to convert 4K UltraHD discs to HLG thereby allowing for more universal playback on devices including SDR displays. While it would be convenient for PQ sources to have consistent brightness characteristics, this is typically not the case. As such, a unique LUT typically needs to be generated for each one.
 
 Before beginning, the following points should be understood:
 
@@ -78,3 +78,31 @@ Regarding the first point above, HLG video streams are mastered in relative brig
 
 Regarding the second point above, HLG is inherently easy here because its gamma curve was designed for it. That is, a HLG video signal can be naively displayed on a modern BT.2020 SDR device with very acceptable results. And if a legacy BT.709 SDR device knows how to map BT.2020
 color, a HLG presentation can then be viewed on such a device with very little indication that it wasn't originally mastered for BT.709 SDR to begin with. This last situation is something that has been continually improving as software support for BT.2020 to BT.709 conversion becomes more widely supported.
+
+# Example Walkthrough
+
+Here's an example of HDR10-to-HLG conversion using entirely free and open source software (FOSS). Specifically, we'll be converting *Alita: Battle Angel* from HDR10 to HLG. First we'll generate a Cube LUT specific to this movie's brightness characteristics and then we'll pass the LUT into FFmpeg to perform the actual conversion.
+
+The prerequisites for this example are:
+
+1. hlg-tools-2.x.x
+2. FFmpeg
+
+## Generate a LUT
+
+There are two things we need to know in order to generate a Cube LUT:
+
+1. The input's MaxCLL value
+2. The exposure adjustment needed
+
+MaxCLL is essentially the peak brightness of a HDR10 video, which can typically be extracted from metadata. The exposure adjustment is a factor that will scale the input's brightness to match the consistent brightness expected by HLG; it is crucial that this be set correctly for HLG to look correct when played back on SDR. Alternatively, the exposure adjustment can be set if the input's reference white value is known.
+
+In the case of *Alita: Battle Angel*, the MaxCLL value is **162** nits and it's reference white value is **48** nits. These values can be provided to **pq2hlg** like so:
+
+`pq2hlg -m 162 -r 48 pq2hlg.cube`
+
+We could also generate a similar LUT by providing an exposure adjustment factor instead of reference white:
+
+`pq2hlg -m 162 -e 1.62 pq2hlg.cube`
+
+In both cases, the resulting LUT is named **pq2hlg.cube**. We will be passing this to FFmpeg in the next step.
