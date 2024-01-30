@@ -2,6 +2,14 @@ This page contains movies, sorted by franchise, and the settings that can be use
 
 These commands assume **hlg-tools-2.x.x**.
 
+# Marvel Cinematic Universe
+
+## Phase One
+
+| Title      | UPC             | Command                                     |
+|------------|-----------------|---------------------------------------------|
+| _Iron Man_ | 7-86936-86198-3 | `pq2hlg -m 826 -e 1.067 -s 128 pq2hlg.cube` |
+
 # SnyderVerse
 
 | Title                                | UPC             | Command                                    |
