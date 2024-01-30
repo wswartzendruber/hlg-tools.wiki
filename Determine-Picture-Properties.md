@@ -5,7 +5,7 @@ In order to generate a Cube LUT, **pq2hlg** needs two parameters that can vary a
 1. MaxCLL
 2. Exposure adjustment
 
-Here we'll walk through determining each by hand using 2008's *Iron Man* as an example.
+Here we'll walk through determining each by hand using 2008's *Iron Man* as an example. The basic idea is that while UltraHD discs have widely varying levels here, legacy discs are much more consistent. We will effectively be using the legacy disc's levels as a reference point for determining the UltraHD disc's levels.
 
 # Prerequisites
 
