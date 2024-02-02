@@ -10,6 +10,7 @@ These commands assume **hlg-tools-2.x.x**.
 |--------------|-----------------|---------------------------------------------|
 | _Iron Man_   | 7-86936-86198-3 | `pq2hlg -m 826 -e 1.067 -s 128 pq2hlg.cube` |
 | _Iron Man 2_ | 7-86936-86201-0 | `pq2hlg -m 558 -e 1.14  -s 128 pq2hlg.cube` |
+| _Thor_       | 7-86936-86447-2 | `pq2hlg -m 566 -r 100   -s 128 pq2hlg.cube` |
 
 # SnyderVerse
 
