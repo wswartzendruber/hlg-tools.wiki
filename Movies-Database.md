@@ -42,6 +42,7 @@ These commands assume **hlg-tools-2.x.x**.
 |--------------------------------|-----------------|---------------------------------------------|
 | _300_                          | 8-83929-71937-2 | `pq2hlg -m 439  -r 100  -s 128 pq2hlg.cube` |
 | _Alita: Battle Angel_          | 0-24543-52017-7 | `pq2hlg -m 162  -r 48   -s 128 pq2hlg.cube` |
+| _Dune_                         | 8-83929-70171-1 | `pq2hlg -m 787  -e 1.2  -s 128 pq2hlg.cube` |
 | _Ghost in the Shell_ [2017]    | 0-32429-27196-9 | `pq2hlg -m 1000 -e 1.3  -s 128 pq2hlg.cube` |
 | _Interstellar_                 | 0-32429-30047-8 | `pq2hlg -m 1242 -e 0.9  -s 128 pq2hlg.cube` |
 | _Rogue One: A Star Wars Story_ | 7-86936-87008-4 | `pq2hlg -m 1049 -e 1.15 -s 128 pq2hlg.cube` |
