@@ -27,10 +27,10 @@ These commands assume **hlg-tools-2.x.x**.
 
 | Title                                | UPC             | Command                                     |
 |--------------------------------------|-----------------|---------------------------------------------|
-| The Matrix                           | 8-83929-59395-8 | `pq2hlg -m 992  -e 1.15 -s 128 pq2hlg.cube` |
-| The Matrix Reloaded                  | 8-83929-62351-8 | `pq2hlg -m 996  -e 1.15 -s 128 pq2hlg.cube` |
-| The Matrix Revolutions               | 8-83929-62352-5 | `pq2hlg -m 996  -e 1.15 -s 128 pq2hlg.cube` |
-| The Matrix Resurrections             | 8-83929-74130-4 | `pq2hlg -m 1044 -e 1.15 -s 128 pq2hlg.cube` |
+| *The Matrix*                         | 8-83929-59395-8 | `pq2hlg -m 992  -e 1.15 -s 128 pq2hlg.cube` |
+| *The Matrix Reloaded*                | 8-83929-62351-8 | `pq2hlg -m 996  -e 1.15 -s 128 pq2hlg.cube` |
+| *The Matrix Revolutions*             | 8-83929-62352-5 | `pq2hlg -m 996  -e 1.15 -s 128 pq2hlg.cube` |
+| *The Matrix Resurrections*           | 8-83929-74130-4 | `pq2hlg -m 1044 -e 1.15 -s 128 pq2hlg.cube` |
 
 # Star Trek
 
