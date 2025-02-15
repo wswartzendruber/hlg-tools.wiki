@@ -23,6 +23,15 @@ These commands assume **hlg-tools-2.x.x**.
 | _Wonder Woman_                       | 8-83929-55327-3 | `pq2hlg -m 1721 -e 1.1 -s 128 pq2hlg.cube` |
 | _Zack Snyder's Justice League_       | 8-83929-77473-9 | `pq2hlg -m 597  -e 1.4 -s 128 pq2hlg.cube` |
 
+# The Matrix
+
+| Title                                | UPC             | Command                                     |
+|--------------------------------------|-----------------|---------------------------------------------|
+| The Matrix                           | 8-83929-59395-8 | `pq2hlg -m 992  -e 1.15 -s 128 pq2hlg.cube` |
+| The Matrix Reloaded                  | 8-83929-62351-8 | `pq2hlg -m 996  -e 1.15 -s 128 pq2hlg.cube` |
+| The Matrix Revolutions               | 8-83929-62352-5 | `pq2hlg -m 996  -e 1.15 -s 128 pq2hlg.cube` |
+| The Matrix Resurrections             | 8-83929-74130-4 | `pq2hlg -m 1044 -e 1.15 -s 128 pq2hlg.cube` |
+
 # Star Trek
 
 | Title                                    | UPC             | Command                                     |
