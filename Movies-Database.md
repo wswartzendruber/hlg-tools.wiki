@@ -27,10 +27,10 @@ These commands assume **hlg-tools-2.x.x**.
 
 | Title                                | UPC             | Command                                     |
 |--------------------------------------|-----------------|---------------------------------------------|
-| *The Matrix*                         | 8-83929-59395-8 | `pq2hlg -m 992  -e 1.15 -s 128 pq2hlg.cube` |
-| *The Matrix Reloaded*                | 8-83929-62351-8 | `pq2hlg -m 996  -e 1.15 -s 128 pq2hlg.cube` |
-| *The Matrix Revolutions*             | 8-83929-62352-5 | `pq2hlg -m 996  -e 1.15 -s 128 pq2hlg.cube` |
-| *The Matrix Resurrections*           | 8-83929-74130-4 | `pq2hlg -m 1044 -e 1.15 -s 128 pq2hlg.cube` |
+| _The Matrix_                         | 8-83929-59395-8 | `pq2hlg -m 992  -e 1.15 -s 128 pq2hlg.cube` |
+| _The Matrix Reloaded_                | 8-83929-62351-8 | `pq2hlg -m 996  -e 1.15 -s 128 pq2hlg.cube` |
+| _The Matrix Revolutions_             | 8-83929-62352-5 | `pq2hlg -m 996  -e 1.15 -s 128 pq2hlg.cube` |
+| _The Matrix Resurrections_           | 8-83929-74130-4 | `pq2hlg -m 1044 -e 1.15 -s 128 pq2hlg.cube` |
 
 # Star Trek
 
@@ -53,6 +53,7 @@ These commands assume **hlg-tools-2.x.x**.
 | _Alita: Battle Angel_          | 0-24543-52017-7 | `pq2hlg -m 162  -r 48   -s 128 pq2hlg.cube` |
 | _Dune_                         | 8-83929-70171-1 | `pq2hlg -m 787  -e 1.2  -s 128 pq2hlg.cube` |
 | _Ghost in the Shell_ [2017]    | 0-32429-27196-9 | `pq2hlg -m 1000 -e 1.3  -s 128 pq2hlg.cube` |
+| _Godzilla Minus One_           | 1-91329-26881-0 | `pq2hlg -m 1636 -e 1.0  -s 128 pq2hlg.cube` |
 | _Interstellar_                 | 0-32429-30047-8 | `pq2hlg -m 1242 -e 0.9  -s 128 pq2hlg.cube` |
 | _Rogue One: A Star Wars Story_ | 7-86936-87008-4 | `pq2hlg -m 1049 -e 1.15 -s 128 pq2hlg.cube` |
 | _Titanic_ [1997]               | 1-91329-24930-7 | `pq2hlg -m 283  -e 1.05 -s 128 pq2hlg.cube` |
