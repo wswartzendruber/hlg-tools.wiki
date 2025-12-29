@@ -43,7 +43,8 @@ These commands assume **hlg-tools-2.x.x**.
 | _Star Trek V: The Final Frontier_        | 1-91329-22750-3 | `pq2hlg -s 65 -m 1000 -e 1.5  pq2hlg.cube` |
 | _Star Trek VI: The Undiscovered Country_ | 1-91329-22750-3 | `pq2hlg -s 65 -m 1000 -r 100  pq2hlg.cube` |
 | _Star Trek: Generations_                 | 1-91329-24278-0 | `pq2hlg -s 65 -m 1000 -e 1.4  pq2hlg.cube` |
-| _Star Trek: First Contact_               | 1-91329-24278-0 | `pq2hlg -s 65 -m 1000 -e 1.25 pq2hlg.cube` |
+| _Star Trek: First Contact_               | 1-91329-24278-0 | `pq2hlg -s 65 -m 1000 -r 100  pq2hlg.cube` |
+| _Star Trek: Insurrection_                | 1-91329-24278-0 | `pq2hlg -s 65 -m 1000 -r 100  pq2hlg.cube` |
 
 # Miscellaneous
 
