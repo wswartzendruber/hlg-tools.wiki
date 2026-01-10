@@ -18,10 +18,10 @@ These commands assume **hlg-tools-2.x.x**.
 
 | Title                                | UPC             | Command                                   |
 |--------------------------------------|-----------------|-------------------------------------------|
-| _Man of Steel_                       | 8-83929-54486-8 | `pq2hlg -s 65  -m 7770 -e 1.5 pq2hlg.cube` |
-| _Batman v Superman: Dawn of Justice_ | 8-83929-53845-4 | `pq2hlg -s 65  -m 4000 -r 100 pq2hlg.cube` |
-| _Wonder Woman_                       | 8-83929-55327-3 | `pq2hlg -s 65  -m 1721 -e 1.1 pq2hlg.cube` |
-| _Zack Snyder's Justice League_       | 8-83929-77473-9 | `pq2hlg -s 65  -m 597  -e 1.4 pq2hlg.cube` |
+| _Man of Steel_                       | 8-83929-54486-8 | `pq2hlg -s 65 -m 7770 -e 1.5 pq2hlg.cube` |
+| _Batman v Superman: Dawn of Justice_ | 8-83929-53845-4 | `pq2hlg -s 65 -m 4000 -r 100 pq2hlg.cube` |
+| _Wonder Woman_                       | 8-83929-55327-3 | `pq2hlg -s 65 -m 1721 -e 1.1 pq2hlg.cube` |
+| _Zack Snyder's Justice League_       | 8-83929-77473-9 | `pq2hlg -s 65 -m 597  -e 1.4 pq2hlg.cube` |
 
 # The Matrix
 
