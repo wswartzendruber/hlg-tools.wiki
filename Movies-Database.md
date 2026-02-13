@@ -52,6 +52,7 @@ These commands assume **hlg-tools-2.x.x**.
 |--------------------------------|-----------------|--------------------------------------------|
 | _300_                          | 8-83929-71937-2 | `pq2hlg -s 65 -m 439  -r 100  pq2hlg.cube` |
 | _Alita: Battle Angel_          | 0-24543-52017-7 | `pq2hlg -s 65 -m 162  -r 48   pq2hlg.cube` |
+| _Apollo 13_                    | 1-91329-00987-1 | `pq2hlg -s 65 -m 1000 -e 1.1  pq2hlg.cube` |
 | _Dune_                         | 8-83929-70171-1 | `pq2hlg -s 65 -m 787  -e 1.2  pq2hlg.cube` |
 | _Ghost in the Shell_ [2017]    | 0-32429-27196-9 | `pq2hlg -s 65 -m 1000 -e 1.3  pq2hlg.cube` |
 | _Godzilla Minus One_           | 1-91329-26881-0 | `pq2hlg -s 65 -m 1636 -e 1.0  pq2hlg.cube` |
