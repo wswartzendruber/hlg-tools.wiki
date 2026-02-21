@@ -58,7 +58,7 @@ These commands assume **hlg-tools-2.x.x**.
 | _Godzilla Minus One_           | 1-91329-26881-0 | `pq2hlg -s 65 -m 1636 -e 1.0  pq2hlg.cube` |
 | _Interstellar_                 | 0-32429-30047-8 | `pq2hlg -s 65 -m 1242 -e 0.9  pq2hlg.cube` |
 | _Resident Evil: Death Island_  | 0-43396-63220-2 | `pq2hlg -s 65 -m 645  -r 137  pq2hlg.cube` |
-| _Resident Evil: Vendetta_      | 0-43396-51019-7 | `pq2hlg -s 65 -m 2345 -r 100  pq2hlg.cube` |
+| _Resident Evil: Vendetta_      | 0-43396-51019-7 | `pq2hlg -s 65 -m 2345         pq2hlg.cube` |
 | _Rogue One: A Star Wars Story_ | 7-86936-87008-4 | `pq2hlg -s 65 -m 1049 -e 1.15 pq2hlg.cube` |
 | _Titanic_ [1997]               | 1-91329-24930-7 | `pq2hlg -s 65 -m 283  -e 1.05 pq2hlg.cube` |
 | _Top Gun_                      | 0-32429-33539-5 | `pq2hlg -s 65 -m 1000 -e 1.2  pq2hlg.cube` |
